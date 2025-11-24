@@ -1,0 +1,5 @@
+relationship 000d98c2-0551-402d-a15b-0e6bdb6a2b73
+	joinOnDateBehavior: datePartOnly
+	fromColumn: Sheet1.Date
+	toColumn: LocalDateTable_fb3b7183-64c2-4767-9149-be8325ba316e.Date
+
